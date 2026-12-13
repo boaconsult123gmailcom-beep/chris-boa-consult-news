@@ -1,4 +1,4 @@
-const cfg=window.CBC_CONFIG||{};const ready=cfg.SUPABASE_URL?.startsWith("https://")&&cfg.SUPABASE_ANON_KEY?.startsWith("ey");const db=ready?window.supabase.createClient(cfg.SUPABASE_URL,cfg.SUPABASE_ANON_KEY):null;const $=id=>document.getElementById(id);let editing=null;
+const ready=cfg.SUPABASE_URL?.startsWith("https://")&&(cfg.SUPABASE_ANON_KEY?.startsWith("ey")||cfg.SUPABASE_ANON_KEY?.startsWith("sb_publishable_"));const db=ready?window.supabase.createClient(cfg.SUPABASE_URL,cfg.SUPABASE_ANON_KEY):null;const $=id=>document.getElementById(id);let editing=null;
 function msg(id,text,isError=false){$(id).textContent=text;$(id).className="formmsg "+(isError?"error":"success")}
 function slugify(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,90)}
 function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
