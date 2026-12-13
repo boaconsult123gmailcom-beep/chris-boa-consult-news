@@ -1,5 +1,4 @@
-const cfg=window.CBC_CONFIG||{};
-const ready=cfg.SUPABASE_URL.startsWith("https://")&&cfg.SUPABASE_ANON_KEY.startsWith("ey");
+const ready=cfg.SUPABASE_URL?.startsWith("https://")&&(cfg.SUPABASE_ANON_KEY?.startsWith("ey")||cfg.SUPABASE_ANON_KEY?.startsWith("sb_publishable_"));
 const db=ready?window.supabase.createClient(cfg.SUPABASE_URL,cfg.SUPABASE_ANON_KEY):null;
 const $=id=>document.getElementById(id);
 let allStories=[],filter="All";
