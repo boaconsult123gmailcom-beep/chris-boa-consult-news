@@ -1,19 +1,11 @@
-/* =========================================
-   CHRIS BOA CONSULT
-   NEWS & MEDIA PLATFORM CONFIGURATION
-========================================= */
+/* CHRIS BOA CONSULT CONFIGURATION */
 
-window.SUPABASE_URL = "https://botqibejyfuxczobbiqm.supabase.co";
+window.CBC_CONFIG = {
+    SUPABASE_URL: "https://botqibejyfuxczobbiqm.supabase.co",
 
-window.SUPABASE_ANON_KEY = "sb_publishable_JUHZzWeGi8BiWWgFq4jKHw_rPorTVZY";
+    SUPABASE_ANON_KEY: "sb_publishable_JUHZzWeGi8BiWWgFq4jKHw_rPorTVZY",
 
-/* =========================================
-   APPLICATION SETTINGS
-========================================= */
+    FACEBOOK_URL: "",
 
-window.APP_NAME = "Chris Boa Consult";
-window.APP_DESCRIPTION = "News, Media, Education, Politics, Culture and Community Updates";
-
-/* =========================================
-   END CONFIGURATION
-========================================= */
+    WHATSAPP_URL: ""
+};
